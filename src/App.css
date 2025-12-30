@@ -1,0 +1,10 @@
+.app {
+  background-color: rgb(141, 141, 215);
+  min-height: 100vh;
+  margin: 0;
+}
+
+.app p {
+  color: rgb(0, 0, 0);
+  font-size: 18px;
+}
